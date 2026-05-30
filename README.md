@@ -1,0 +1,2 @@
+# Tinder
+Tinderda danışmaq olur 
